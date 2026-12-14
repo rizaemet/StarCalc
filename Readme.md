@@ -1,7 +1,7 @@
 
 Scrap Clicker 2 oyuncuları için yardımcı uygulama.
 
-Türkçe çeviri ve mıknatıs miktarı harf notasyonu için [https://github.com/jugh3ad/StarCalc](https://github.com/jugh3ad/StarCalc) kaynağından fork edilmiştir.
+Türkçe çeviri ve mıknatıs miktarı harf notasyonu için [StarCalc](https://github.com/jugh3ad/StarCalc) kaynağından fork edilmiştir.
 
 Aşağıdaki değerleri girdiğinizde hedef Yıldız Seviyesine ulaşmak için gereken Altın Hurda, Mıknatıs ve Yıldız Parçası sayısını hesaplar:
 * Mevcut Yıldız Seviyesi
